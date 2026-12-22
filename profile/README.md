@@ -1,13 +1,20 @@
+<h1 align="center">VoPort AI</h1>
+
+<p align="center">
+  <strong>Code from the couch. Keep your AI agents on your desk.</strong><br/>
+  Local-first companion for macOS, Windows, Android, and iOS — live quotas, offline voice, remote prompts, and 4 playful built-in skins.
+</p>
+
 <p align="center">
   <a href="https://github.com/Voport/voport-ai">
-    <img src="https://raw.githubusercontent.com/Voport/voport-ai/main/assets/images/hero-banner.svg" alt="VoPort AI — Local-First Mission Control for AI Coding Agents" width="100%" />
+    <img src="https://raw.githubusercontent.com/Voport/voport-ai/main/assets/images/hero-workflow.jpg" alt="VoPort AI — Desk Sidekick, Talk Don't Type, Tap to Decide" width="100%" />
   </a>
 </p>
 
-Monitor live quotas, inspect active sessions, answer interactive multi-question prompts, and dictate offline voice instructions straight to the AI coding agents running on your desktop — with zero cloud audio upload and instant QR pairing.
-
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Voport/voport-ai/main/assets/images/use-cases.svg" alt="VoPort AI Use Cases" width="100%" />
+  <a href="https://github.com/Voport/voport-ai">
+    <img src="https://raw.githubusercontent.com/Voport/voport-ai/main/assets/images/skins-showcase.svg" alt="VoPort AI 4 Built-in Skins" width="100%" />
+  </a>
 </p>
 
 ---
@@ -16,7 +23,7 @@ Monitor live quotas, inspect active sessions, answer interactive multi-question 
 
 | Repository | Description | License |
 | --- | --- | --- |
-| **[Voport/voport-ai](https://github.com/Voport/voport-ai)** | Cross-platform desktop companion (`macOS` / `Windows` / `Linux`), native `Android` & `iOS` mobile apps, offline SenseVoice ASR, 18 AI agent adapters, and 4 structural UI skins. | GNU AGPL-3.0 + Commercial |
+| **[Voport/voport-ai](https://github.com/Voport/voport-ai)** | Cross-platform desktop companion (`macOS` / `Windows` / `Linux`), native `Android` & `iOS` mobile apps, offline SenseVoice ASR, 18 AI agent adapters, and 4 playful UI skins. | GNU AGPL-3.0 + Commercial |
 
 ---
 
