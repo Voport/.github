@@ -19,18 +19,23 @@
 
 ---
 
+## Highlights (v1.4.4)
+
+- **20 AI Agents & Unified Balance Ledger**: Real-time quota dials for **Codex** and **Antigravity**, plus a compact 4-skin Balance Ledger & local SQLite Relay Center for **DeepSeek**, **WorkBuddy / WorkBuddy AI**, **OpenRouter**, **SiliconFlow**, and custom **One API / New API** relays.
+- **Immersive Chat & Restart-Safe Queues**: Full-screen mobile conversation mode, per-session drafts, SHA-256 attachment deduplication, one-tap **↻ Retry** on failed Antigravity turns, and disk-persisted host queues that never drop messages on restart.
+- **Safe Reading Font Scale & Rich GFM Reader**: Tables, code copy, diff highlights, inline images, and 4-stop reading font sizing (`A-`/`A+`) that never breaks layout.
+- **Local-First & Zero Cloud**: Offline SenseVoiceSmall + Silero VAD speech recognition, instant QR pairing, and automatic USB / LAN / Tailscale failover.
+
 ## Repositories
 
 | Repository | Description | License |
 | --- | --- | --- |
-| **[Voport/voport-ai](https://github.com/Voport/voport-ai)** | Cross-platform desktop companion (`macOS` / `Windows` / `Linux`), native `Android` & `iOS` mobile apps, offline SenseVoice ASR, 18 AI agent adapters, and 4 playful UI skins. | GNU AGPL-3.0 + Commercial |
+| **[Voport/voport-ai](https://github.com/Voport/voport-ai)** | Cross-platform desktop companion (`macOS` / `Windows` / `Linux`), native `Android` & `iOS` Web PWA, offline SenseVoice ASR, 20 AI agent adapters, and 4 playful UI skins. | GNU AGPL-3.0 + Commercial |
 
 ---
 
 ## Downloads & Community
 
-- **Latest Installers (`macOS .dmg` / `Windows .exe` / `Android .apk`)**: [GitHub Releases](https://github.com/Voport/voport-ai/releases)
-- **Questions & Ideas**: [GitHub Discussions](https://github.com/Voport/voport-ai/discussions)
-- **Bug Reports & Feature Requests**: [GitHub Issues](https://github.com/Voport/voport-ai/issues)
-- **Security Reporting**: [Security Policy](https://github.com/Voport/voport-ai/blob/main/SECURITY.md)
-- **Commercial Licensing & Open Core**: [Commercial License](https://github.com/Voport/voport-ai/blob/main/COMMERCIAL_LICENSE.md)
+- **Latest Releases**: [github.com/Voport/voport-ai/releases](https://github.com/Voport/voport-ai/releases/latest)
+- **Issues & Feature Requests**: [github.com/Voport/voport-ai/issues](https://github.com/Voport/voport-ai/issues)
+- **Discussions**: [github.com/Voport/voport-ai/discussions](https://github.com/Voport/voport-ai/discussions)
